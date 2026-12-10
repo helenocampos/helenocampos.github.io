@@ -10,9 +10,7 @@ Horário: terças e quintas, das 10h às 12h
 
 Sala: H-324A
 
-Período letivo 2026.2: de 10 de agosto a 19 de dezembro de 2026. Primeira aula em
-11/08/2026, última em 17/12/2026. Não há aula em 08/09 e 10/09, nem na semana de
-integração acadêmica, de 05 a 09/10.
+Período letivo: 2026.2.
 
 Curso: Engenharia de Computação e Informação (ECI) --- Escola Politécnica / COPPE.
 
@@ -169,17 +167,8 @@ complexidade real, não só cadastros. Um dos projetos deve ter ao menos uma cla
 de alta complexidade por integrante do grupo, com complexidade ciclomática mínima
 de 10 por classe sob teste.
 
-{: style="border-collapse: collapse; width: 70%;" border="1"}
-| Marco | Data |
-|---|---|
-| Formação dos grupos e escolha do(s) sistema(s) | até 03/09 |
-| Criar o repositório do grupo e fazer fork do(s) sistema(s) | até 10/09 |
-| **Entrega 1** (20%) | até 11/10 |
-| Apresentação da Entrega 1 | 13/10 e 15/10 |
-| Acompanhamento e dúvidas da Entrega 2 | 26/11 |
-| Plantão do trabalho final | 03/12 |
-| **Entrega 2** (30%) | até 06/12 |
-| Apresentação final | 08/12, 10/12 e 15/12 |
+O trabalho tem duas entregas, cada uma seguida de apresentação em aula. As datas
+de cada etapa estão no Moodle.
 
 **Entrega 1:** descrição do escopo, código-fonte original (fork), casos de teste
 unitários de pelo menos uma classe por integrante, plano de teste no template
