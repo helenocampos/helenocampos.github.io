@@ -1,0 +1,74 @@
+---
+title: Engenharia de Software Experimental
+in_menu: true
+sort_info: 2
+---
+# CPS820 - Engenharia de Software Experimental
+
+<BR/>
+Professores: Guilherme Horta Travassos e Heleno Campos
+
+Horário: quartas-feiras, das 13h às 17h
+
+Período: 3º período de 2026 do PESC, de 23/09 a 16/12/2026.
+
+Curso: Pós-graduação em Engenharia de Sistemas e Computação (PESC/COPPE/UFRJ).
+
+Sala de aula virtual da disciplina: usaremos o [Moodle do PESC](https://moodle.cos.ufrj.br)
+para os avisos, o cronograma, as leituras e o material das aulas. Como o conteúdo
+pode ser atualizado semanalmente, consulte-o com frequência.
+
+## Sobre a disciplina
+
+A disciplina apresenta conceitos, métodos e técnicas para a realização de
+estudos empíricos e experimentais em Engenharia de Software (ES). O programa
+aborda tipos de estudos primários (foco principal) e secundários, abordagens
+quantitativas e qualitativas, processos experimentais, planejamento de estudos,
+métodos de análise de dados e avaliação da validade dos resultados.
+
+Além da discussão de conceitos e métodos, a disciplina inclui um componente
+prático, no qual os alunos planejam e conduzem estudos primários em ES. O
+objetivo é que tenham contato inicial com o ciclo de uma investigação
+experimental, da definição do problema e das perguntas de pesquisa ao
+planejamento, à execução, à análise e à comunicação dos resultados.
+
+## Conteúdo
+
+* Estudos primários em ES
+* Estudos quantitativos e qualitativos
+* Processos experimentais
+* Ética em estudos experimentais
+* Estudos secundários em ES
+* Planejamento de estudos primários quantitativos
+* Estudos qualitativos e estratégias de análise
+* Surveys
+* Mineração de repositórios de software
+* Métodos estatísticos aplicados a estudos quantitativos em ES
+* Estudos baseados em simulação
+* Uso de modelos de linguagem de grande porte (LLMs) em estudos primários e
+  secundários
+
+## Atividades
+
+* Participação nas aulas e discussões
+* Leitura e discussão de artigos científicos, com preparação de resumos
+* Apresentação de trabalhos pelos alunos
+* Elaboração e discussão de protocolos de estudos
+* Planejamento e condução de estudos primários
+* Análise de dados experimentais
+* Uso de ferramentas e técnicas de apoio à experimentação
+* Elaboração de relatório científico
+* Apresentação dos resultados dos estudos realizados
+
+## Bibliografia básica
+
+* JURISTO, N.; MORENO, A. *Basics of Software Engineering Experimentation*.
+  Kluwer Academic Publishers, 2001.
+* WOHLIN, C.; RUNESON, P.; HÖST, M.; OHLSSON, M. C.; REGNELL, B.; WESSLÉN, A.
+  *Experimentation in Software Engineering: An Introduction*. 2. ed. Springer, 2012.
+* SHULL, F.; SINGER, J.; SJØBERG, D. I. K. (eds.). *Guide to Advanced Empirical
+  Software Engineering*. Springer, 2008.
+* FELDERER, M.; TRAVASSOS, G. H. (eds.). *Contemporary Empirical Methods in
+  Software Engineering*. Springer, 2020.
+* MENDEZ, D.; AVGERIOU, P.; KALINOWSKI, M.; BIN ALI, N. (eds.). *Handbook on
+  Teaching Empirical Software Engineering*. 2024.
